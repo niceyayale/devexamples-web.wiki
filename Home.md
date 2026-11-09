@@ -14,6 +14,12 @@ Searchable, copy-ready code examples for developers
 - Short explanations beside each example
 - Example library expanded continuously
 
+## Guides & References
+
+- **[DevExamples - Copy-Ready Code Examples FAQ](FAQ)** — This FAQ addresses common questions about using the DevExamples wiki to locate, understand, and copy code snip
+- **[DevExamples - Copy-Ready Code Examples — Glossary](Glossary)** — This glossary defines key terms used across the DevExamples wiki, which provides [Searchable, copy-ready code 
+- **[DevExamples - Copy-Ready Code Examples — Tools & Use Cases](Tools)** — This page describes the categories of code examples available on DevExamples and the specific use cases they a
+
 ## Technical Articles
 
 ### [Using Copy-Ready Code Examples Without Breaking Your Project](https://github.com/niceyayale/devexamples-web/wiki/using-copy-ready-code-examples-without-breaking-your-project)
